@@ -141,17 +141,6 @@
 
 ---
 
-## 开源项目
-
-| 项目 | 说明 | 技术栈 | 状态 |
-| :--- | :--- | :--- | :--- |
-| [**go_basic_frame_api**](https://github.com/kt4077/go_basic_frame_api) | Go 后端基础框架：管理端 / 用户端双端 API、RBAC 权限、JWT + Redis 会话、多存储文件上传、操作审计 | Go · Gin · GORM · MySQL · Redis | ![stars](https://img.shields.io/github/stars/kt4077/go_basic_frame_api?style=flat-square&color=blue) |
-| [**go_basic_frame_admin**](https://github.com/kt4077/go_basic_frame_admin) | 配套后台管理前端：菜单驱动动态路由、接口级按钮权限、明暗主题、标签页 | Vue 3 · TypeScript · Vite · Element Plus | ![stars](https://img.shields.io/github/stars/kt4077/go_basic_frame_admin?style=flat-square&color=blue) |
-
-> 镜像仓库（Gitee）：[go_basic_frame_api](https://gitee.com/open-source-project-open/go_basic_frame_api) · [go_basic_frame_admin](https://gitee.com/open-source-project-open/go_basic_frame_admin)
-
----
-
 ## 数据统计
 
 <div align="center">
